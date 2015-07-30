@@ -2,9 +2,9 @@ To create questions. you will use a .yml text format. Examples are included with
 You must adhere strictly to the format otherwise compilation errors will occur.
 
 
-Specifically, each question must start with "space" "dash" "question:" "space" "your question"
+Specifically, each question must start with  "space"  "dash"  "question:"  "space"  "your question"
 
-It must then have "double spaces" "answer:" "space" "[answers, separated, by, commas]"
+It must then have  "double spaces"  "answer:"  "space"  "[answers, separated, by, commas]"
 
 Note: Make sure questions and answers are within quotation marks.
 
