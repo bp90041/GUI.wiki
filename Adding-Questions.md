@@ -4,18 +4,18 @@ You must adhere strictly to the format otherwise compilation errors will occur.
 The format is as follows.
 * videos: [Left, Right, Iso, Front]
 * survey:
-  * question: "x?"
-   * * answer: ["a","b","c"]
-   * * type: "BUTTON"
-  * question: "y?"
-   * * answer: ["d","e","f"]
-   * * type: "RADIO"
-  * question: "z?"
-   * * answer: ["g","h","i"]
-   * * type: "CHECK"
-  * question: "v?"
-   * * answer: [1,6,2]
-   * * type: "SLIDER"
+  * - question: "x?"
+   * answer: ["a","b","c"]
+   * type: "BUTTON"
+  * - question: "y?"
+   * answer: ["d","e","f"]
+   * type: "RADIO"
+  * - question: "z?"
+   * answer: ["g","h","i"]
+   * type: "CHECK"
+  * - question: "v?"
+   * answer: [1,6,2]
+   * type: "SLIDER"
 
 Specifically, each question must start with "space" "dash" "question:" "space" "your question"*
 It must then have "double spaces" "answer:" "space" "[answers, separated, by, commas]"*
