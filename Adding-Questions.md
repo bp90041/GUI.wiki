@@ -8,7 +8,7 @@ It must then have  "double spaces"  "answer:"  "space"  "[answers, separated, by
 
 Note: Make sure questions and answers are within quotation marks.
 
-Finally it must end with "double spaces" "type:" "TYPE IN ALL UPPERCASE"
+Finally it must end with "double spaces" "type:" "Space" "TYPE IN ALL UPPERCASE"
 
 The following types are supported: Radio Buttons (RADIO), Buttons (BUTTONS), Checkboxes (CHECK), Sliders (SLIDE), and Textboxes (TEXT)
 
